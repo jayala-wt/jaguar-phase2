@@ -2,13 +2,17 @@
 
 **Author:** John Ayala, Wanatux LLC ([wanatux.net](https://wanatux.net))
 **Registered:** 2026-12-11, before the measurement period
-**Status:** registered plan. Measurement runs 2026-12-11 to 2027-01-08; results will be added here.
+**Status:** registered 2026-12-11 (v2.1); current version v2.2 (2026-12-18). Measurement runs 2026-12-11 to
+2027-01-08; results will be added here.
 
-This repository timestamps the Phase 2 research plan before any "after" data exists. The plan file
-is not edited after this commit; any deviation will be logged in a separate file.
+This repository timestamps the Phase 2 research plan before any "after" data exists. Plan files are
+never edited after they are committed: the study learns as it runs, and each change is a new version
+with a dated changelog. Corrections and the reason for each version are in [ERRATA.md](ERRATA.md).
 
-- Plan: [`Ayala_2026_Phase2_Research_Plan_v2.1.md`](Ayala_2026_Phase2_Research_Plan_v2.1.md)
-- SHA-256 of the plan: `4e36b2bcf6f1e3140d142069886fbd1789ec30fde85a94ea7d9890c0fc814a43`
+- Current plan: [`Ayala_2026_Phase2_Research_Plan_v2.2.md`](Ayala_2026_Phase2_Research_Plan_v2.2.md)
+  (2026-12-18), SHA-256 `b46c73e18e1469f006bad1016d180374a3460de6d54af29c43e35922023be206`
+- Registered plan: [`Ayala_2026_Phase2_Research_Plan_v2.1.md`](Ayala_2026_Phase2_Research_Plan_v2.1.md)
+  (2026-12-11), SHA-256 `4e36b2bcf6f1e3140d142069886fbd1789ec30fde85a94ea7d9890c0fc814a43`
 - Phase 1 (concluded): [osf.io/bvy3q](https://osf.io/bvy3q/), with its closure report
 
 **Question:** does an AI operating environment (Jaguar, built on Ubuntu) actually finish the work it

@@ -24,3 +24,15 @@ were closed with a note.
   2026-11-19").
 - The five weeks before registration (ending 2026-11-13 through 2026-12-11) were backfilled as
   "before" data.
+
+## 2026-12-18: plan v2.2
+
+Week 1 showed two problems, and the plan now learns from them as a new version instead of a silent
+edit: [`Ayala_2026_Phase2_Research_Plan_v2.2.md`](Ayala_2026_Phase2_Research_Plan_v2.2.md)
+(sha256 `b46c73e18e1469f006bad1016d180374a3460de6d54af29c43e35922023be206`). v2.1 stays here unchanged. In short:
+
+- 31 of the 32 "no evidence" closures in week 1 were the supervisor's own alert issues, not work.
+  v2.2 leaves alerts out of completions (verified share 0.90; 0.22 under v2.1, still reported).
+- Finding 2: the daily "N tasks need you" line was never read, so the operator queue sat for a
+  week. The queue now goes into the operator's todo list, which also gives measure 6 directly.
+- Completions unblocked by an operator session are flagged as assisted.
